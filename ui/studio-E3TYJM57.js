@@ -1,0 +1,1 @@
+import{a as o}from"./module-AL672OEC.js";import"./module-2EJT22UF.js";import"./module-7WMRG6KJ.js";import"./module-2P5XKEEM.js";import"./module-VYJEIOTT.js";var p;self.onmessage=({data:e})=>{e.type==="start"?(e.canvas=new OffscreenCanvas(2,2),p=o(e,s=>self.postMessage(s,s.bitmap?[s.bitmap]:[])),self.postMessage({type:"booted"})):p?.(e)};
